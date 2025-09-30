@@ -141,7 +141,9 @@ h1 {
   color: var(--link);
 }
 
-/* Print mobile */
+
+
+/* Mobile */
 @page {
   size: Letter;
   margin: 1in;
@@ -156,7 +158,6 @@ h1 {
   }
 }
 
-/* cta mobile */
 @media (max-width: 600px) {
   .cta {
     max-width: 80%;
@@ -168,5 +169,16 @@ h1 {
     margin: 14px auto;
     font-size: 16px;
     padding: 10px 12px;
+  }
+  .card-content {
+    grid-template-columns: 140px 1fr;
+  }
+  .card-content .card-col {
+    font-size: 13px;
+    padding: 8px 10px;
+  }
+  .card-content .v {
+    font-size: 13px;
+    padding: 8px 10px;
   }
 }
